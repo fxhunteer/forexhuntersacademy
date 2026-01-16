@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="description" content="Forex Hunters Academy - Master Institutional Price Action, Gold Signals, and Crypto Trading. Join the Risk Takers Team.">
+<meta name="keywords" content="Forex Trading Nigeria, Crypto Signals, Gold Trading, Forex Hunters Academy, Risk Takers Team">
+<meta name="author" content="Forex Hunters Academy">
+
+<meta property="og:title" content="Forex Hunters Academy | Join the Hunt">
+<meta property="og:description" content="Professional Forex & Crypto training. Physical and Online classes available.">
+<meta property="og:url" content="https://your-link-here.com">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forex Hunters Academy | Master the Hunt</title>
+    <style>
+        :root {
+            --primary-gold: #D4AF37;
+            --bg-dark: #050505;
+            --card-bg: #111;
+            --text-light: #f4f4f4;
+            --wa-green: #25D366;
+            --tg-blue: #0088cc;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            overflow-x: hidden;
+        }
+
+        /* Ticker Header */
+        .ticker-wrapper {
+            height: 40px;
+            background: #000;
+            border-bottom: 1px solid #222;
+        }
+
+        /* Navigation */
+        header {
+            padding: 25px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0,0,0,0.9);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-gold);
+            text-transform: uppercase;
+        }
+
+        .logo span { color: #fff; }
+
+        /* Hero Section */
+        .hero {
+            padding: 100px 5%;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1611974717482-58a00f93da1c?auto=format&fit=crop&q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h1 { font-size: 3.5rem; margin-bottom: 20px; }
+        .hero h1 span { color: var(--primary-gold); }
+        .hero p { font-size: 1.2rem; color: #ccc; max-width: 800px; margin: 0 auto 30px; }
+
+        /* Pricing Section */
+        .academy-offers { padding: 80px 5%; }
+        .section-title { text-align: center; font-size: 2.5rem; margin-bottom: 50px; }
+        .section-title span { color: var(--primary-gold); }
+
+        .pricing-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px,81fr)); 
+            gap: 30px; 
+        }
+
+        .price-card { 
+            background: var(--card-bg); 
+            padding: 40px; 
+            border-radius: 20px; 
+            border: 1px solid #222; 
+            text-align: center; 
+            transition: 0.4s; 
+            position: relative; 
+        }
+
+        .price-card:hover { border-color: var(--primary-gold); transform: translateY(-10px); }
+        
+        .price-card.premium { border: 2px solid var(--primary-gold); box-shadow: 0 0 20px rgba(212,175,55,0.1); }
+
+        .badge { 
+            position: absolute; top: 15px; right: 15px; 
+            background: var(--primary-gold); color: #000; 
+            padding: 5px 12px; border-radius: 50px; font-size: 0.7rem; font-weight: bold; 
+        }
+
+        .price { font-size: 3rem; font-weight: bold; margin: 20px 0 5px; }
+        .price-alt { color: var(--primary-gold); font-size: 1.2rem; font-weight: bold; margin-bottom: 20px; }
+
+        ul { list-style: none; padding: 0; margin: 30px 0; }
+        ul li { padding: 10px 0; color: #aaa; border-bottom: 1px solid #222; }
+
+        .btn-wa { display: block; background: var(--wa-green); color: #fff; padding: 15px; border-radius: 8px; text-decoration: none; font-weight: bold; margin-top: 10px; }
+        .btn-tel { display: block; background: var(--tg-blue); color: #fff; padding: 15px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+
+        /* Chart Section */
+        .live-analysis { padding: 80px 5%; background: #080808; }
+
+        /* Market Pulse Section */
+        .market-pulse { padding: 80px 5%; background: #000; }
+        .widget-card { background: #111; padding: 25px; border-radius: 15px; border: 1px solid #222; }
+
+        /* Footer */
+        .main-footer { background: #000; padding: 80px 5% 30px; border-top: 1px solid #222; }
+        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 50px; }
+        .footer-about p { color: #777; line-height: 1.8; margin-top: 20px; }
+        .footer-links h4 { color: var(--primary-gold); margin-bottom: 20px; }
+        .footer-links a { display: block; color: #555; text-decoration: none; margin-bottom: 10px; }
+        .footer-bottom { text-align: center; padding-top: 50px; color: #333; font-size: 0.9rem; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .market-pulse-grid { grid-template-columns: 1fr !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="ticker-wrapper">
+        <div class="tradingview-widget-container">
+            <div class="tradingview-widget-container__widget"></div>
+            <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+            {
+                "symbols": [
+                    { "proName": "FX_IDC:EURUSD", "title": "EUR/USD" },
+                    { "proName": "BITSTAMP:BTCUSD", "title": "Bitcoin" },
+                    { "proName": "BITSTAMP:ETHUSD", "title": "Ethereum" },
+                    { "proName": "NASDAQ:AAPL", "title": "Apple" },
+                    { "proName": "NASDAQ:TSLA", "title": "Tesla" },
+                    { "proName": "OANDA:XAUUSD", "title": "Gold" },
+                    { "proName": "INDEX:DXY", "title": "US Dollar Index" }
+                ],
+                "showSymbolLogo": true, "colorTheme": "dark", "isTransparent": true, "displayMode": "adaptive", "locale": "en"
+            }
+            </script>
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">Forex Hunters <span>Academy</span></div>
+        <nav>
+            <a href="https://wa.me/qr/24LALCECFMZXC1" style="color:var(--primary-gold); text-decoration:none; font-weight:bold;"></a>
+        </nav>
+    </header>
+
+    <section class="hero">
+   <h1>Precision Trading. <br><span>Maximum Results.</span></h1>
+        <p>Don't chase the market. Join the elite hunters using institutional strategies to dominate Forex, Crypto, and Stocks.</p>
+        <a href="#offers" class="btn-wa" style="display:inline-block; width:250px; background:var(--primary-gold); color:black;">Explore Programs</a>
+    </section>
+
+    <section class="academy-offers" id="offers">
+        <div class="container">
+            <h2 class="section-title">Join The <span>Hunt</span></h2>
+            <div class="pricing-grid">
+                
+                <div class="price-card">
+                    <h3>Free Signals</h3>
+                    <div class="price">FREE</div>
+                    <ul>
+                        <li>Daily Market Outlook</li>
+                        <li>2-3 High Quality Signals</li>
+                        <li>Risk Management Tips</li>
+                    </ul>
+                    <a href="https://t.me/shwhkjeiwy8eid" class="btn-tel" target="_blank">Join Telegram Channel</a>
+                </div>
+
+                <div class="price-card premium">
+                    <div class="badge">Most Popular</div>
+                    <h3>Risk Takers Team</h3>
+                    <div class="price">$150 <span>/ Mo</span></div>
+                    <div class="price-alt">$230 <span>/ Lifetime</span></div>
+                    <ul>
+                        <li>VIP Gold Signals</li>
+                        <li>Live Trading Sessions</li>
+                        <li>1-on-1 Mentorship</li>
+                    </ul>
+                    <a href="https://wa.me/message/3CBTNYCPB6M7M1" class="btn-wa" target="_blank">Join Risk Takers </a>
+                </div>
+
+                <div class="price-card">
+                    <h3>The Academy</h3>
+                    <div class="price">$70 <span>/ 3 Mo</span></div>
+                    <div class="price-alt">$100 <span>/ 4 Mo</span></div>
+                    <p style="margin-top:10px;"><strong>Online Class: $50</strong></p>
+                    <ul>
+                        <li>Institutional Curriculum</li>
+                        <li>Physical Trading Hub Access</li>
+                        <li>Certificate of Mastery</li>
+                    </ul>
+                    <a href="https://wa.me/message/3CBTNYCPB6M7M1" class="btn-wa" target="_blank">Join Academy </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="live-analysis">
+        <h2 style="text-align:center; color: var(--primary-gold); margin-bottom:40px;">Live Hunter Analysis Terminal</h2>
+        <div id="tradingview_advanced" style="border: 1px solid #333; border-radius: 10px; overflow: hidden;"></div>
+        <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
+        <script type="text/javascript">
+        new TradingView.widget({
+          "width": "100%", "height": 600, "symbol": "FX:EURUSD",
+          "interval": "D", "timezone": "Etc/UTC", "theme": "dark",
+          "style": "1", "locale": "en", "toolbar_bg": "#f1f3f6",
+          "enable_publishing": false, "hide_side_toolbar": false,
+          "allow_symbol_change": true, "container_id": "tradingview_advanced"
+        });
+        </script>
+    </section>
+
+    <section class="market-pulse">
+        <h2 style="text-align:center; color: var(--primary-gold); margin-bottom: 30px;">Global Market <span>Pulse</span></h2>
+        <div class="market-pulse-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div class="widget-card">
+                <h4 style="color: #fff; margin-bottom: 15px;">Crypto Market Heatmap</h4>
+                <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-crypto-coins-heatmap.js" async>
+                { "dataSource": "AllCrypto", "colorTheme": "dark", "hasTopBar": false, "isTransparent": true, "width": "100%", "height": "400" }
+                </script>
+            </div>
+            <div class="widget-card">
+                <h4 style="color: #fff; margin-bottom: 15px;">Stock Market (S&P 500)</h4>
+                <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-stock-heatmap.js" async>
+                { "dataSource": "S&P500", "blockSize": "market_cap", "blockColor": "change", "colorTheme": "dark", "hasTopBar": false, "isTransparent": true, "width": "100%", "height": "400" }
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <div class="logo">Forex Hunters <span>Academy</span></div>
+                <p>Forex Hunters Academy is an elite training ground for traders who want to master the art of institutional price action. We don't chase markets; we hunt them with precision, discipline, and the right risk management.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Programs</h4>
+                <a href="#">Risk Takers VIP</a>
+                <a href="#">Physical Academy</a>
+                <a href="#">Online Bootcamps</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Forex Hunters Academy. All Rights Reserved. <br>
+            <small>Trading forex and crypto involves high risk. Past performance does not guarantee future results.</small>
+        </div>
+    </footer>
+
+</body>
+</html>
